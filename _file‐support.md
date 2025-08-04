@@ -1,3 +1,4 @@
+# 🗂️ Supported File Formats
 
 ### Format Support Legend
 - 🟢 Fully supported and tested
