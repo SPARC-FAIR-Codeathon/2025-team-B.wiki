@@ -1,3 +1,4 @@
+# 🌩️ Zarr AWS: super‐charging SPARC data
 <img width="1159" height="163" alt="sparcfuse+zarr+aws=datalake" src="https://github.com/user-attachments/assets/95923caf-5a45-4217-9d59-475ef52e4ef2" />
 
 > **TL;DR** — Zarr is a cloud-native chunked-array format that lets you *stream* only the bytes you need.  
