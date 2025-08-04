@@ -8,7 +8,7 @@ contain the root `toctree` directive. -->
 # Contents:
 
 * [Documentation](api.md)
-  * [[api|`convert_imaging_file()`]]
+  * [[api]]
   * [`download_and_convert_sparc_data()`](api.md#sparc_fuse_core.download_and_convert_sparc_data)
   * [`download_and_move_sparc_file()`](api.md#sparc_fuse_core.download_and_move_sparc_file)
   * [`fetch_dataset_metadata()`](api.md#sparc_fuse_core.fetch_dataset_metadata)
