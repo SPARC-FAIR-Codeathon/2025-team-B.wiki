@@ -1,5 +1,3 @@
-## ❓ Why SPARC FUSE?
-
 ### The headache  
 * SPARC hosts **40 + heterogeneous file formats** and **countless sub-variants** (custom internal structures) – each with its own quirks.  
 * Researchers lose precious hours hunting converters and writing glue code instead of analysing data.  
