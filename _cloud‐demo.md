@@ -1,3 +1,4 @@
+# ☁️ Cloud‐first Demo: Prepare & Consume Data from S3
 
 This demo illustrates a simple, end-to-end workflow for cloud-based data handling:  
 Convert SPARC primary files into Zarr format, upload them to S3, consolidate metadata, and open them directly in Xarray without downloading the entire dataset. You stream only the slices you need, making your analysis quicker and easier.
