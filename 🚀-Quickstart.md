@@ -1,5 +1,3 @@
-## 🚀 Quick start
-
 ### Command-line interface
 
 ```bash
