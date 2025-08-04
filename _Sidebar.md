@@ -1,7 +1,7 @@
 [What is SPARC FUSE?](Home)<br>
 [🚀 Quickstart](🚀-Quickstart)<br>
-[❓ Why SPARC FUSE?](❓ -Why SPARC FUSE?)<br>
-[🚀 Quickstart](🚀-Quickstart)<br>
+[❓ -Why SPARC FUSE?](❓-Why-SPARC-FUSE?)<br>
+[🌩️ Zarr AWS: super‐charging SPARC data](🌩️-Zarr---AWS/-super‐charging-SPARC-data)<br>
 [🚀 Quickstart](🚀-Quickstart)<br>
 [🚀 Quickstart](🚀-Quickstart)<br>
 
