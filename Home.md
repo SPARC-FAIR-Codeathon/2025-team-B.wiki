@@ -1,4 +1,4 @@
-<img src="./assets/logo.png" width="1000"/>
+<img src="https://github.com/SPARC-FAIR-Codeathon/2025-team-B/blob/main/assets/logo.png" width="1000"/>
 
 ## What is SPARC FUSE?
 
