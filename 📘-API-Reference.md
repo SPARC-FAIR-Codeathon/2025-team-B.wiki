@@ -1,5 +1,3 @@
-# Documentation
-
 ### sparc_fuse_core.convert_imaging_file(local_path, \*, output_dir, ome_zarr_version=None, method='dask_image_gaussian', output_scale='3')
 
 Convert *local_path* to an OME-Zarr store and return its Path.
