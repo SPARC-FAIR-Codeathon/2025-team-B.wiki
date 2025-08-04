@@ -4,4 +4,5 @@
 [🌩️ Zarr AWS: super‐charging SPARC data](zarr-aws)<br><br>
 [☁️ Cloud‐first Demo: Prepare & Consume Data from S3](cloud-demo)<br><br>
 [🗂️ Supported File Formats](file-support)<br><br>
-[📘 API Reference](api)
+[📘 API Reference]()
+[utils.py Function Documentaion](api-utils)
