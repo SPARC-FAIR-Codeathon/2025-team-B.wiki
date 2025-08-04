@@ -1,3 +1,4 @@
+## sparc_fuse_core
 ### sparc_fuse_core.convert_imaging_file(local_path, \*, output_dir, ome_zarr_version=None, method='dask_image_gaussian', output_scale='3')
 
 Convert *local_path* to an OME-Zarr store and return its Path.
@@ -35,6 +36,8 @@ found or an error occurs during download or movement, an error message is printe
 * **Raises:**
   * **FileNotFoundError** – If no matching file is found in the SPARC dataset.
   * **Exception** – For any other errors encountered during download or file movement.
+
+## utils
 
 ### sparc_fuse_core.fetch_dataset_metadata(dataset_id)
 
