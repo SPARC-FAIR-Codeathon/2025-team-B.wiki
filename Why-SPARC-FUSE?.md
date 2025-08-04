@@ -24,7 +24,8 @@
 ✅ Currently, out of the box, **SPARC FUSE supports over 82% of all imaging and time-series file types** found in public SPARC datasets.
   
 <p align="center">
-  <img src="./assets/sparc_fuse_overview.png" width="600"
+  <img src="https://github.com/SPARC-FAIR-Codeathon/2025-team-B/blob/main/assets/sparc_fuse_overview.png"
+ width="600"
        alt="Many formats in – one clean Zarr/MAT/NPZ out">
 </p>
 
@@ -87,7 +88,7 @@
 ![.cxd Imaging](https://img.shields.io/badge/.cxd-Imaging-blueviolet)
  <p align="center">
   <b>SPARC FUSE: One data format to unite them all</b>
-  <img src="./assets/artwork.png" width="800" alt="artowrk"><br/>
+  <img src="https://github.com/SPARC-FAIR-Codeathon/2025-team-B/blob/main/assets/artwork.png" width="800" alt="artowrk"><br/>
  </p>
  
 ---
