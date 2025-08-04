@@ -1,5 +1,4 @@
 # 📘 API Reference
-# Documentation
 
 ### sparc_fuse_core.consolidate_s3_metadata(bucket, remote_path, region='eu-north-1')
 
